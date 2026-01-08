@@ -1,4 +1,4 @@
-> I use GitHub to post personal projects, share things I create, and manage files.
+I use GitHub to post personal projects, share things I create, and manage files.
 
 My main project right now is **Flashcardsish**, a free flashcards app with cloud syncing, custom fields, and quality of life features. Check it out [here](https://flashcardsish.owenwhelan.com/), with the repo [here](https://github.com/RockhopperHD/flashcardsish).
 
